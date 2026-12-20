@@ -1,0 +1,2 @@
+Hello this is Muntaha and I am writing inside this file from python file handlingand now i am appending some content inside the file
+ Muntaha is a Superman
